@@ -1,0 +1,32 @@
+﻿   Compiling escrow_hub v0.1.0 (C:\Users\new\Downloads\Web3 Freelancing\contracts\Scarb.toml)
+error[E0006]: Identifier not found.
+ --> C:\Users\new\Downloads\Web3 Freelancing\contracts\src\escrow_hub.cairo:515:39
+                if m.status != super::EscrowHubImpl::MILESTONE_APPROVED {
+                                      ^^^^^^^^^^^^^
+
+error[E0006]: Identifier not found.
+ --> C:\Users\new\Downloads\Web3 Freelancing\contracts\src\escrow_hub.cairo:531:39
+                if m.status != super::EscrowHubImpl::MILESTONE_PENDING {
+                                      ^^^^^^^^^^^^^
+
+error[E3001]: Variable was previously moved.
+ --> C:\Users\new\Downloads\Web3 Freelancing\contracts\src\escrow_hub.cairo:322:25
+                amount: escrow.total_amount,
+                        ^^^^^^^^^^^^^^^^^^^
+note: variable was previously used here:
+  --> C:\Users\new\Downloads\Web3 Freelancing\contracts\src\escrow_hub.cairo:318:53
+            self.contracts.entry(contract_id).write(escrow);
+                                                    ^^^^^^
+note: Trait has no implementation in context: core::traits::Copy::<escrow_hub::escrow_hub::EscrowContract>.
+
+error[E3001]: Variable was previously moved.
+ --> C:\Users\new\Downloads\Web3 Freelancing\contracts\src\escrow_hub.cairo:323:24
+                token: escrow.token,
+                       ^^^^^^^^^^^^
+note: variable was previously used here:
+  --> C:\Users\new\Downloads\Web3 Freelancing\contracts\src\escrow_hub.cairo:318:53
+            self.contracts.entry(contract_id).write(escrow);
+                                                    ^^^^^^
+note: Trait has no implementation in context: core::traits::Copy::<escrow_hub::escrow_hub::EscrowContract>.
+
+error: could not compile `escrow_hub` due to 4 previous errors

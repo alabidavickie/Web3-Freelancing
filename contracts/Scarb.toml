@@ -1,0 +1,15 @@
+[package]
+name = "escrow_hub"
+version = "0.1.0"
+edition = "2024_07"
+
+[dependencies]
+starknet = ">=2.9.0"
+openzeppelin = { git = "https://github.com/OpenZeppelin/cairo-contracts.git", tag = "v0.20.0" }
+
+[[target.starknet-contract]]
+sierra = true
+casm = true
+
+[dev-dependencies]
+cairo_test = "2.16.1"

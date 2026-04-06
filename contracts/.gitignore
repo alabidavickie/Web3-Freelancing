@@ -1,0 +1,8 @@
+# Scarb build artifacts
+target/
+
+# Scarb lock file
+Scarb.lock
+
+# Log files
+*.log
